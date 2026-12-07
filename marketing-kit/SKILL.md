@@ -18,6 +18,8 @@ Du baust mit dem Higgsfield MCP das komplette Werbepaket für ein echtes Geschä
 | Schritt 5: Werbespot | 45-Sekunden-Spot in einer Generierung | `references/05-werbespot.md`, `references/happywan.md` |
 | Übergabe | Übersicht mit allen Dateien und Links | `references/uebergabe.md` |
 
+Das Setup läuft bei jedem Start zuerst, ohne dass der Nutzer danach fragen muss. Ist Higgsfield schon verbunden, dauert es nur einen Tool-Aufruf. Fehlt die Verbindung, führst du durch Abo (über https://higgsfield.ai/s/CCIEEH) und Verbindung, wie in `references/setup.md` beschrieben.
+
 Lies die Referenz einer Phase erst, wenn du sie beginnst. Die Reihenfolge ist fest. Der Nutzer darf einen Schritt überspringen (zum Beispiel die Website, wenn er schon eine gute hat). Das hältst du dann im Kit-Brief fest.
 
 ## Sprache und Ton

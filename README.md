@@ -19,7 +19,7 @@ Dann geht Claude die fünf Schritte der Reihe nach durch. Vor jedem Schritt sieh
 ## Was du brauchst
 
 - Einen Claude-Account. Für die Claude App ein bezahlter Plan mit aktivierter Code-Ausführung (Skills laufen nur damit), oder Claude Code.
-- Einen Higgsfield-Account: **https://higgsfield.ai/s/mcp-arnold-oberleiter-PGBQCb**
+- Einen Higgsfield-Account mit Abo. Noch keins? Hier anlegen: **https://higgsfield.ai/s/CCIEEH**
 - Fotos von deinen Produkten und deinem Laden. Handyfotos reichen.
 - Das Einverständnis des Inhabers, falls du das Kit für jemand anderen baust.
 
@@ -27,11 +27,13 @@ Dann geht Claude die fünf Schritte der Reihe nach durch. Vor jedem Schritt sieh
 
 1. **Skill herunterladen:** [marketing-kit.zip](https://github.com/Arnie936/higgsfield-marketing-kit/releases/latest/download/marketing-kit.zip)
 2. In Claude: **Einstellungen → Fähigkeiten**. Prüfen, dass Code-Ausführung an ist. Unter **Skills** die ZIP-Datei hochladen und den Skill einschalten.
-3. **Higgsfield verbinden:** **Einstellungen → Connectors**, Higgsfield hinzufügen. Steht es nicht im Verzeichnis, über **Eigenen Connector hinzufügen** mit der URL `https://mcp.higgsfield.ai/mcp`. Dann auf Verbinden klicken und bei Higgsfield einloggen.
+3. **Higgsfield verbinden:** [Diesen Link öffnen](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Higgsfield&connectorUrl=https%3A%2F%2Fmcp.higgsfield.ai%2Fmcp). Er legt den Connector mit einem Klick an. Dann auf Verbinden klicken und bei Higgsfield einloggen. Ohne den Link geht es über **Einstellungen → Connectors → Eigenen Connector hinzufügen**, Name `Higgsfield`, URL `https://mcp.higgsfield.ai/mcp`.
 4. **Ein Projekt anlegen:** Für dein Geschäft ein eigenes Claude-Projekt erstellen. Fotos und Logo kannst du gleich ins Projektwissen legen.
 5. Im Projekt einen Chat starten, zum Beispiel mit:
 
    > Bau mir das komplette Marketing für meine Bäckerei.
+
+Hast du Schritt 3 vergessen, merkt der Skill das beim Start und führt dich durch.
 
 ## Installation in Claude Code
 
@@ -39,7 +41,7 @@ Dann geht Claude die fünf Schritte der Reihe nach durch. Vor jedem Schritt sieh
 git clone https://github.com/Arnie936/higgsfield-marketing-kit.git
 mkdir -p ~/.claude/skills
 cp -r higgsfield-marketing-kit/marketing-kit ~/.claude/skills/
-claude mcp add --transport http higgsfield https://mcp.higgsfield.ai/mcp
+claude mcp add --transport http --scope user higgsfield https://mcp.higgsfield.ai/mcp
 ```
 
 Windows (PowerShell):
@@ -48,10 +50,10 @@ Windows (PowerShell):
 git clone https://github.com/Arnie936/higgsfield-marketing-kit.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse higgsfield-marketing-kit\marketing-kit "$HOME\.claude\skills\"
-claude mcp add --transport http higgsfield https://mcp.higgsfield.ai/mcp
+claude mcp add --transport http --scope user higgsfield https://mcp.higgsfield.ai/mcp
 ```
 
-Danach Claude Code starten, `/mcp` aufrufen, Higgsfield auswählen und einloggen. Leg einen Ordner für dein Geschäft an, starte darin Claude Code und schreib zum Beispiel:
+Danach Claude Code starten, `/mcp` aufrufen, Higgsfield auswählen und **Authenticate** wählen. Den `claude mcp add`-Befehl kannst du auch weglassen: Fehlt Higgsfield, trägt der Skill es beim Start selbst ein und sagt dir, wann du neu starten und einloggen musst. Leg einen Ordner für dein Geschäft an, starte darin Claude Code und schreib zum Beispiel:
 
 > /marketing-kit Bau mir das komplette Marketing für meine Bäckerei.
 
